@@ -1,5 +1,5 @@
 Welcome to the Above the Iron Curtain wiki!
 
 Links:
-* Modules
+* [Modules](https://github.com/Press-X-To-Pay-Respects/AboveTheIronCurtain/wiki/Modules)
 * Levels/Missions
