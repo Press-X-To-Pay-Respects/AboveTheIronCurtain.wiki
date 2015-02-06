@@ -33,3 +33,5 @@ TODO:
 11) When ready to make a commit, open GitHub, create your commit, synch changes.
 
 12) When ready to merge your changes to the gh-pages branch, open the branch, synch changes, and merge branches so that the resultant is gh-pages.
+
+13) Go to [here](http://press-x-to-pay-respects.github.io/AboveTheIronCurtain/dist/) to see your changes live!
