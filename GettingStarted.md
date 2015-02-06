@@ -6,6 +6,12 @@ TODO:
 
   Add sources used to create steps so it is easier to deconstruct when errors happen.
 
+  Add further steps, or own page, on how to add new files to src.
+
+  Buy more giant paper.
+
+Steps:
+
 1) Install [GitHub for windows](https://windows.github.com/).
 
 2) Open GitHub (the application) and sign in.
